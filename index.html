@@ -50,7 +50,7 @@
         <nav class="navbar">
           <ul class="nav-list">
             <li class="nav-item">
-              <a href="#about" class="nav-link active">About</a>
+              <a href="#about" class="nav-link">About</a>
             </li>
             <li class="nav-item">
               <a href="#projects" class="nav-link">Projects</a>
@@ -196,7 +196,11 @@
           <h2 class="section-title">Get in Touch</h2>
           <div class="title-decorator"></div>
 
-          <form class="contact-form">
+          <form
+            class="contact-form"
+            action="https://formspree.io/f/mzzkbprg"
+            method="POST"
+          >
             <div class="form-group">
               <label for="name">Your Name</label>
               <input type="text" id="name" name="name" required />
@@ -220,5 +224,6 @@
         </section>
       </div>
     </main>
+    <script src="script.js"></script>
   </body>
 </html>
