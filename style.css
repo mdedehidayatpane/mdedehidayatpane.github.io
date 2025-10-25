@@ -1,0 +1,435 @@
+/* --- Aturan Reset & Global (REVISI BENAR) --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* --- Layout Utama Portfolio (REVISI BENAR) --- */
+.portfolio-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.sidebar {
+  flex-basis: 300px;
+  flex-shrink: 0;
+  background-color: #1e1e1f;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.main-content {
+  flex-grow: 1;
+  background-color: #1e1e1f;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Styling Sidebar --- */
+.profile-info {
+  background-color: #242426;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.profile-avatar {
+  margin-bottom: 15px;
+}
+
+.profile-avatar img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #383838;
+  object-position: 50% 5%;
+}
+
+.profile-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.profile-title {
+  font-size: 14px;
+  color: #a0a0a0;
+}
+
+/* --- Styling Info Kontak --- */
+.contact-info {
+  margin-top: 25px;
+  background-color: #242426;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.info-item:last-child {
+  margin-bottom: 0;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #e0e0e0;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.info-value {
+  font-size: 14px;
+  color: #a0a0a0;
+  overflow-wrap: break-word;
+  text-align: right;
+}
+
+/* --- Styling Social Media Links --- */
+.social-links {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.social-links a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background-color: #242426;
+  border-radius: 50%;
+  margin: 0 5px;
+  text-decoration: none;
+  line-height: 40px;
+  transition: background-color 0.3s ease;
+}
+
+.social-links a i {
+  color: #a0a0a0;
+  font-size: 16px;
+}
+
+.social-links a:hover {
+  background-color: #f7b733;
+}
+
+.social-links a:hover i {
+  color: #121212;
+}
+
+/* --- Styling Konten Utama --- */
+.content-section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.title-decorator {
+  width: 60px;
+  height: 4px;
+  background-color: #f7b733;
+  border-radius: 2px;
+  margin-bottom: 20px;
+}
+
+.section-text {
+  font-size: 15px;
+  color: #a0a0a0;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.section-text:last-child {
+  margin-bottom: 0;
+}
+
+/* --- Styling Grid Layanan --- */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background-color: #242426;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card-icon {
+  margin-bottom: 15px;
+}
+
+.card-icon i {
+  font-size: 28px;
+  color: #f7b733;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.card-description {
+  font-size: 14px;
+  color: #a0a0a0;
+  line-height: 1.5;
+}
+
+/* --- Aturan Responsif --- */
+/* --- Aturan Responsif --- */
+@media (max-width: 900px) {
+  .portfolio-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* --- TAMBAHKAN ATURAN BARU DI BAWAH INI --- */
+
+  /* 3. Mengecilkan padding kartu di HP */
+  .sidebar,
+  .main-content {
+    padding: 20px; /* Tadinya 30px */
+  }
+
+  /* 4. Mengecilkan font judul di HP */
+  .section-title {
+    font-size: 20px; /* Tadinya 24px */
+  }
+}
+
+/* --- Styling Navbar --- */
+.navbar {
+  /* Menggunakan flexbox untuk mendorong daftar link ke kanan */
+  display: flex;
+  justify-content: flex-end; /* Dorong ke ujung (kanan) */
+
+  /* Jarak dari navbar ke 'About Me' di bawahnya */
+  margin-bottom: 25px;
+
+  /* Garis bawah tipis untuk memisahkan navbar dari konten */
+  /* border-bottom: 1px solid #383838;
+  padding-bottom: 15px; Jarak dari link ke garis bawah */
+}
+
+.nav-list {
+  /* Menghilangkan bullet points */
+  list-style: none;
+
+  /* Membuat item daftar (li) berbaris horizontal */
+  display: flex;
+}
+
+.nav-item {
+  /* Memberi jarak antar link */
+  margin-left: 20px;
+}
+
+.nav-link {
+  /* Menghilangkan garis bawah pada link */
+  text-decoration: none;
+
+  /* Warna teks link (abu-abu redup) */
+  color: #a0a0a0;
+  font-size: 14px;
+  font-weight: 500;
+
+  /* Transisi halus untuk perubahan warna */
+  /* transition: color 0.3s ease; */
+  /* Membuat garis bawah 'transparan' agar ada ruang */
+  border-bottom: 2px solid transparent;
+  /* Menambahkan padding yang tadi kita hapus dari navbar */
+  padding-bottom: 15px;
+}
+
+/* Style untuk link yang sedang di-hover */
+.nav-link:hover {
+  color: #f7b733; /* Warna kuning emas */
+  border-bottom-color: #f7b733;
+}
+
+/* Style untuk link yang sedang 'aktif' */
+.nav-link.active {
+  color: #f7b733; /* Warna kuning emas */
+  border-bottom-color: #f7b733;
+}
+
+/* --- Styling Grid Proyek --- */
+.projects-grid {
+  /* Menggunakan CSS Grid lagi */
+  display: grid;
+
+  /* Kita buat 2 kolom, tapi kamu bisa ganti 'repeat(2, 1fr)' 
+     menjadi '1fr' jika kamu ingin proyeknya tampil 1 kolom (lebih besar) 
+    */
+  grid-template-columns: repeat(2, 1fr);
+
+  /* Jarak antar kartu proyek */
+  gap: 20px;
+}
+
+.project-card {
+  /* Style untuk satu kartu proyek */
+  background-color: #242426; /* Warna kartu yang konsisten */
+  border-radius: 15px; /* Sudut tumpul */
+
+  /* Efek bayangan yang konsisten */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+  /* KUNCI: Ini akan 'memaksa' gambar di dalamnya 
+       untuk ikut tumpul di bagian sudut */
+  overflow: hidden;
+
+  /* Transisi untuk efek hover */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover yang sama seperti kartu layanan */
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.project-image {
+  width: 100%; /* Gambar mengisi lebar kartu */
+  height: auto; /* Tinggi gambar otomatis (menjaga rasio) */
+
+  /* Ini membuat gambar tampil sebagai 'blok' 
+       dan menghilangkan spasi aneh di bawahnya */
+  display: block;
+}
+
+.project-info {
+  /* Jarak di dalam area teks (di bawah gambar) */
+  padding: 20px;
+}
+
+.project-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.project-description {
+  font-size: 14px;
+  color: #a0a0a0;
+  line-height: 1.5;
+}
+
+/* --- Styling Contact Form --- */
+.form-group {
+  /* Memberi jarak di bawah setiap grup (label + input) */
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  /* 'display: block' membuat label tampil di barisnya sendiri */
+  display: block;
+
+  /* Jarak dari label ke kotak input di bawahnya */
+  margin-bottom: 8px;
+
+  font-size: 14px;
+  color: #a0a0a0; /* Warna abu-abu redup */
+  font-weight: 500;
+}
+
+/* Menata kotak input dan textarea */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%; /* Memenuhi lebar kontainer */
+  padding: 12px; /* Jarak di DALAM kotak input */
+
+  /* Style kotak input yang 'dark' */
+  background-color: #242426;
+  border: 1px solid #383838; /* Garis tepi abu-abu gelap */
+  border-radius: 10px; /* Sudut tumpul */
+
+  color: #e0e0e0; /* Warna teks yang diketik (putih) */
+
+  font-family: sans-serif; /* Pastikan font-nya sama */
+  font-size: 15px;
+
+  /* Transisi halus untuk efek 'focus' */
+  transition: border-color 0.3s ease;
+}
+
+/* Mengatur agar textarea hanya bisa di-resize vertikal */
+.contact-form textarea {
+  resize: vertical;
+}
+
+/* Style saat pengguna meng-klik kotak input */
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form textarea:focus {
+  /* Menghilangkan 'glow' biru default browser */
+  outline: none;
+
+  /* Mengganti warna garis tepi menjadi kuning */
+  border-color: #f7b733;
+}
+
+/* Style untuk tombol 'Kirim' */
+.submit-button {
+  display: inline-block;
+  background-color: #f7b733; /* Warna kuning emas */
+  color: #121212; /* Teks warna gelap agar kontras */
+  border: none; /* Tanpa garis tepi */
+  padding: 12px 25px; /* Ukuran tombol */
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer; /* Mengubah kursor menjadi 'tangan' */
+
+  /* Transisi halus untuk efek hover */
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #f8c257; /* Sedikit lebih terang saat di-hover */
+}
