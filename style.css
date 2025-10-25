@@ -433,3 +433,18 @@ body {
 .submit-button:hover {
   background-color: #f8c257; /* Sedikit lebih terang saat di-hover */
 }
+
+/* --- Styling Pesan 'Thank You' --- */
+.thank-you-message {
+  /* Sembunyikan secara default */
+  display: none;
+
+  /* Style pesan */
+  background-color: #242426;
+  color: #f7b733;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  margin-top: 20px;
+}
